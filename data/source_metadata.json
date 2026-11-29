@@ -1,0 +1,10 @@
+﻿{
+    "dataset_name":  "PaySim",
+    "source_url":  "https://www.kaggle.com/datasets/ealaxi/paysim1",
+    "original_filename":  "PS_20174392719_1491204439457_log.csv",
+    "local_filename":  "paysim_transactions.csv",
+    "file_size_bytes":  493534783,
+    "hash_algorithm":  "SHA256",
+    "sha256":  "16910F90577B0D981BF8FF289714510BB89BC71BFF7D3F220F024E287E4EEA6B",
+    "registered_at_utc":  "2026-11-29T11:33:52.2202430Z"
+}

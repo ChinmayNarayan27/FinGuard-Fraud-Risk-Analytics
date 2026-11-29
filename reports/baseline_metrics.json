@@ -1,0 +1,206 @@
+{
+    "profiling_metadata": {
+        "dataset": "PaySim",
+        "file_name": "paysim_transactions.csv",
+        "file_size_bytes": 493534783,
+        "profiled_at_utc": "2026-11-29T12:11:20.501980+00:00",
+        "chunk_size": 100000,
+        "total_chunks": 64,
+        "execution_seconds": 17.18
+    },
+    "dataset_overview": {
+        "total_rows": 6362620,
+        "total_columns": 11,
+        "columns": [
+            "step",
+            "type",
+            "amount",
+            "nameOrig",
+            "oldbalanceOrg",
+            "newbalanceOrig",
+            "nameDest",
+            "oldbalanceDest",
+            "newbalanceDest",
+            "isFraud",
+            "isFlaggedFraud"
+        ]
+    },
+    "data_quality": {
+        "missing_values": {
+            "step": 0,
+            "type": 0,
+            "amount": 0,
+            "nameOrig": 0,
+            "oldbalanceOrg": 0,
+            "newbalanceOrig": 0,
+            "nameDest": 0,
+            "oldbalanceDest": 0,
+            "newbalanceDest": 0,
+            "isFraud": 0,
+            "isFlaggedFraud": 0
+        },
+        "negative_values": {
+            "amount": 0,
+            "oldbalanceOrg": 0,
+            "newbalanceOrig": 0,
+            "oldbalanceDest": 0,
+            "newbalanceDest": 0
+        },
+        "zero_values": {
+            "amount": 16,
+            "oldbalanceOrg": 2102449,
+            "newbalanceOrig": 3609566,
+            "oldbalanceDest": 2704388,
+            "newbalanceDest": 2439433
+        },
+        "non_finite_values": {
+            "amount": 0,
+            "oldbalanceOrg": 0,
+            "newbalanceOrig": 0,
+            "oldbalanceDest": 0,
+            "newbalanceDest": 0
+        },
+        "within_chunk_duplicates": 0,
+        "invalid_transaction_types": 0,
+        "invalid_fraud_labels": 0,
+        "invalid_flag_labels": 0,
+        "invalid_steps": 0,
+        "invalid_amounts": 0,
+        "missing_account_ids": 0,
+        "critical_invalid_rows": 0,
+        "critical_valid_rows": 6362620
+    },
+    "transaction_metrics": {
+        "total_transaction_value": 1144392944759.77,
+        "average_transaction_value": 179861.90354913071,
+        "minimum_transaction_amount": 0.0,
+        "maximum_transaction_amount": 92445516.64,
+        "transaction_count_by_type": {
+            "PAYMENT": 2151495,
+            "CASH_OUT": 2237500,
+            "CASH_IN": 1399284,
+            "TRANSFER": 532909,
+            "DEBIT": 41432
+        },
+        "transaction_value_by_type": {
+            "CASH_IN": 236367391912.46008,
+            "CASH_OUT": 394412995224.48987,
+            "DEBIT": 227199221.28000003,
+            "PAYMENT": 28093371138.36999,
+            "TRANSFER": 485291987263.17
+        }
+    },
+    "fraud_metrics": {
+        "fraud_transactions": 8213,
+        "legitimate_transactions": 6354407,
+        "valid_fraud_labels": 6362620,
+        "fraud_rate_pct": 0.12908204481801522,
+        "fraud_exposure": 12056415427.84,
+        "average_fraud_value": 1467967.2991403872,
+        "fraud_exposure_rate_pct": 1.0535206008606486,
+        "fraud_count_by_type": {
+            "CASH_OUT": 4116,
+            "TRANSFER": 4097
+        },
+        "fraud_value_by_type": {
+            "CASH_OUT": 5989202243.830001,
+            "TRANSFER": 6067213184.010001
+        }
+    },
+    "detection_metrics": {
+        "flagged_transactions": 16,
+        "evaluation_population": 6362620,
+        "true_positive": 16,
+        "false_positive": 0,
+        "false_negative": 8197,
+        "true_negative": 6354407,
+        "precision_pct": 100.0,
+        "recall_pct": 0.19481310118105444,
+        "false_positive_rate_pct": 0.0,
+        "accuracy_pct": 99.87116942391657,
+        "f1_score": 0.0038886863531413293,
+        "captured_fraud_value": 77785563.69,
+        "missed_fraud_value": 11978629864.15,
+        "fraud_value_capture_rate_pct": 0.6451798559494054
+    },
+    "temporal_metrics": {
+        "minimum_step": 1,
+        "maximum_step": 743,
+        "daily_transactions": {
+            "1": 574255,
+            "2": 455238,
+            "3": 1070,
+            "4": 28240,
+            "5": 9789,
+            "6": 441005,
+            "7": 420583,
+            "8": 449637,
+            "9": 417919,
+            "10": 392945,
+            "11": 417859,
+            "12": 349776,
+            "13": 428583,
+            "14": 397876,
+            "15": 401282,
+            "16": 375594,
+            "17": 425766,
+            "18": 20999,
+            "19": 11300,
+            "20": 19727,
+            "21": 24593,
+            "22": 53437,
+            "23": 51012,
+            "24": 32709,
+            "25": 57853,
+            "26": 13885,
+            "27": 8578,
+            "28": 14661,
+            "29": 54890,
+            "30": 11287,
+            "31": 272
+        },
+        "daily_fraud_transactions": {
+            "1": 271,
+            "2": 309,
+            "3": 310,
+            "4": 262,
+            "5": 252,
+            "6": 228,
+            "7": 272,
+            "8": 278,
+            "9": 255,
+            "10": 282,
+            "11": 262,
+            "12": 298,
+            "13": 242,
+            "14": 246,
+            "15": 250,
+            "16": 252,
+            "17": 320,
+            "18": 268,
+            "19": 256,
+            "20": 236,
+            "21": 272,
+            "22": 256,
+            "23": 216,
+            "24": 280,
+            "25": 240,
+            "26": 272,
+            "27": 280,
+            "28": 248,
+            "29": 260,
+            "30": 268,
+            "31": 272
+        }
+    },
+    "reconciliation_checks": {
+        "Source row count matches expected count": true,
+        "Source column count matches expected count": true,
+        "Fraud and legitimate counts reconcile": true,
+        "Valid transaction category counts reconcile": true,
+        "Confusion matrix reconciles": true,
+        "Data quality counts reconcile": true,
+        "Fraud exposure does not exceed total value": true,
+        "Temporal counts reconcile": true
+    }
+}

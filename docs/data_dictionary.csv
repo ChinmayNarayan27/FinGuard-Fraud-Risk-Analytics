@@ -1,0 +1,13 @@
+
+column_name,expected_data_type,category,description,example,validation_rule
+step,integer,Temporal,Hourly simulation step,1,Positive integer
+type,string,Transaction,Transaction category,TRANSFER,Must belong to supported transaction categories
+amount,decimal,Financial,Recorded transaction amount,20000.00,Non-negative finite value
+nameOrig,string,Identifier,Sender account identifier,C123456789,Non-empty identifier
+oldbalanceOrg,decimal,Financial,Sender balance before transaction,50000.00,Profile negative and missing values
+newbalanceOrig,decimal,Financial,Sender balance after transaction,30000.00,Profile negative and missing values
+nameDest,string,Identifier,Receiver account identifier,C987654321,Non-empty identifier
+oldbalanceDest,decimal,Financial,Receiver balance before transaction,10000.00,Account for merchant balance limitations
+newbalanceDest,decimal,Financial,Receiver balance after transaction,30000.00,Account for merchant balance limitations
+isFraud,integer,Label,Reference fraud classification,0,Must be 0 or 1
+isFlaggedFraud,integer,Detection,Existing simulator fraud flag,0,Must be 0 or 1
