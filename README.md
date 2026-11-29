@@ -107,11 +107,23 @@ flowchart TD
 | reports/ | Analytical findings and recommendations |
 | tests/ | Data quality and validation tests |
 
+
+## Business Documentation
+
+| Document | Description |
+|---|---|
+| [Business Requirements](docs/business/business_requirements.md) | Business objectives and functional requirements |
+| [Stakeholder Analysis](docs/business/stakeholder_analysis.md) | Stakeholder requirements and decision-making needs |
+| [Project Scope](docs/business/project_scope.md) | Scope, assumptions, constraints and limitations |
+| [KPI Dictionary](docs/business/kpi_dictionary.md) | Standardized definitions for 30 business metrics |
+| [Business Questions](docs/business/business_questions.md) | 42 analytical questions across six business domains |
+
+
 ## Development Status
 
 - [x] Project initialization
 - [x] Local Python environment configuration
-- [ ] Business requirements documentation
+- [x] Business requirements documentation
 - [ ] Data acquisition and profiling
 - [ ] Bronze layer implementation
 - [ ] Silver layer implementation
