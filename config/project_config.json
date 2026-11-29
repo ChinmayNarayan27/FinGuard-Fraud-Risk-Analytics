@@ -1,0 +1,42 @@
+
+{
+    "project": {
+        "name": "FinGuard",
+        "version": "1.0.0",
+        "environment": "databricks_free_edition"
+    },
+    "catalog": "finguard",
+    "schemas": {
+        "landing": "landing",
+        "bronze": "bronze",
+        "silver": "silver",
+        "gold": "gold",
+        "audit": "audit"
+    },
+    "volumes": {
+        "raw_files": "raw_files",
+        "exports": "exports"
+    },
+    "source": {
+        "dataset_name": "PaySim",
+        "file_name": "paysim_transactions.csv",
+        "expected_records": 6362620,
+        "expected_columns": 11,
+        "file_format": "csv",
+        "header": true
+    },
+    "tables": {
+        "bronze_transactions": "raw_transactions",
+        "silver_transactions": "cleaned_transactions",
+        "silver_quarantine": "quarantined_transactions",
+        "gold_transactions": "fact_transactions",
+        "pipeline_audit": "pipeline_execution_log",
+        "quality_audit": "data_quality_log"
+    },
+    "processing": {
+        "local_chunk_size": 100000,
+        "transaction_amount_precision": 20,
+        "transaction_amount_scale": 2,
+        "timezone": "UTC"
+    }
+}
