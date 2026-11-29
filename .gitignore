@@ -1,0 +1,69 @@
+
+# ==========================================
+# FinGuard - Git Ignore Configuration
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Large data files
+*.parquet
+*.delta
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+.databrickscfg
+
+# Databricks local configuration
+.databricks/
+
+# Power BI temporary and cache files
+*.pbix.tmp
+*.pbit.tmp
+**/.pbi/cache.abf
+**/.pbi/localSettings.json
+
+# Logs and temporary files
+*.log
+*.tmp
+logs/
+temp/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build and distribution files
+build/
+dist/
+*.egg-info/

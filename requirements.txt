@@ -1,0 +1,32 @@
+
+# FinGuard - Local Python Dependencies
+
+# Data manipulation and numerical computing
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Statistical analysis
+scipy
+
+# Risk analysis and model evaluation
+scikit-learn
+
+# Data storage and file handling
+pyarrow
+openpyxl
+
+# Notebook development
+jupyter
+ipykernel
+
+# Environment configuration
+python-dotenv
+
+# Testing and code quality
+pytest
+ruff
